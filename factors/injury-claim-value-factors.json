@@ -1,0 +1,141 @@
+{
+  "id": "injury-claim-value-factors",
+  "name": "Injury Claim Value Factors",
+  "version": "0.1.0",
+  "disclaimer": "Public organization aid only; not legal advice, medical advice, valuation advice, or a guarantee of claim outcome.",
+  "categories": [
+    {
+      "id": "liability",
+      "label": "Liability and incident proof",
+      "weight": 25,
+      "items": [
+        {
+          "id": "incident-report",
+          "label": "Police, incident, or crash report",
+          "priority": "high",
+          "points": 5,
+          "description": "Official report number or copy, if available."
+        },
+        {
+          "id": "scene-evidence",
+          "label": "Scene photos, videos, and physical evidence",
+          "priority": "high",
+          "points": 5,
+          "description": "Photos/videos of scene, vehicles, hazards, property damage, weather, lighting, or physical evidence."
+        },
+        {
+          "id": "witness-info",
+          "label": "Witness names and contact information",
+          "priority": "medium",
+          "points": 4,
+          "description": "Witness names, phone/email, statements, or business surveillance locations."
+        },
+        {
+          "id": "adverse-party-info",
+          "label": "At-fault party and insurance information",
+          "priority": "high",
+          "points": 5,
+          "description": "Names, policy information, claim contacts, plate numbers, employer/commercial details where relevant."
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "label": "Medical treatment and causation proof",
+      "weight": 35,
+      "items": [
+        {
+          "id": "initial-treatment",
+          "label": "Initial treatment records",
+          "priority": "high",
+          "points": 5,
+          "description": "ER, urgent care, primary care, or first medical visit records after the incident."
+        },
+        {
+          "id": "ongoing-treatment",
+          "label": "Ongoing treatment plan and records",
+          "priority": "high",
+          "points": 5,
+          "description": "Follow-up care, therapy, imaging, referrals, specialist visits, and treatment gaps explained."
+        },
+        {
+          "id": "medical-bills",
+          "label": "Medical bills and health-insurance EOBs",
+          "priority": "high",
+          "points": 5,
+          "description": "Bills, liens, explanations of benefits, balances, and payment records."
+        },
+        {
+          "id": "diagnosis-imaging",
+          "label": "Diagnosis, imaging, and objective findings",
+          "priority": "medium",
+          "points": 4,
+          "description": "Diagnosis records, imaging reports, clinical findings, and impairment documentation."
+        },
+        {
+          "id": "future-care",
+          "label": "Future-care or permanency notes",
+          "priority": "medium",
+          "points": 4,
+          "description": "Provider notes on future treatment, impairment, restrictions, or ongoing symptoms."
+        }
+      ]
+    },
+    {
+      "id": "damages",
+      "label": "Economic and life-impact damages",
+      "weight": 30,
+      "items": [
+        {
+          "id": "lost-income",
+          "label": "Lost income or missed-work proof",
+          "priority": "medium",
+          "points": 4,
+          "description": "Employer letters, pay stubs, missed shifts, tax records, or self-employment documentation."
+        },
+        {
+          "id": "daily-impact-log",
+          "label": "Daily impact or symptom log",
+          "priority": "medium",
+          "points": 3,
+          "description": "Plain-language notes about pain, sleep, household tasks, family impact, and activity restrictions."
+        },
+        {
+          "id": "out-of-pocket-costs",
+          "label": "Out-of-pocket receipts",
+          "priority": "medium",
+          "points": 3,
+          "description": "Prescriptions, mileage, medical equipment, rideshare, home help, property loss, and related costs."
+        },
+        {
+          "id": "photos-of-injury",
+          "label": "Injury photos over time",
+          "priority": "low",
+          "points": 2,
+          "description": "Dated photos showing visible injuries, bruising, scarring, casts, braces, or other visible changes."
+        }
+      ]
+    },
+    {
+      "id": "communications",
+      "label": "Insurance and claim communications",
+      "weight": 10,
+      "items": [
+        {
+          "id": "carrier-correspondence",
+          "label": "Insurance letters, emails, and portal messages",
+          "priority": "high",
+          "points": 5,
+          "description": "Coverage, liability, valuation, deadlines, document requests, and settlement communications."
+        },
+        {
+          "id": "recorded-statement-requests",
+          "label": "Recorded-statement or release requests",
+          "priority": "medium",
+          "points": 3,
+          "description": "Requests for statements, authorizations, releases, or broad medical-record access."
+        }
+      ]
+    }
+  ]
+}

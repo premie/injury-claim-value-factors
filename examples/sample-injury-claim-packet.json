@@ -1,0 +1,15 @@
+{
+  "title": "Sample Injury Claim Evidence Packet",
+  "completedItems": [
+    "incident-report",
+    "scene-evidence",
+    "adverse-party-info",
+    "initial-treatment",
+    "ongoing-treatment",
+    "medical-bills",
+    "carrier-correspondence"
+  ],
+  "notes": [
+    "Example fixture only. Do not store real names, medical details, policy references, settlement communications, or private photos in this public repo."
+  ]
+}

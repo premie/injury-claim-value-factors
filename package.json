@@ -1,0 +1,33 @@
+{
+  "name": "injury-claim-value-factors",
+  "version": "0.1.0",
+  "description": "A public-safe injury claim evidence factor model and completeness scoring utility.",
+  "type": "module",
+  "bin": {
+    "injury-claim-factor-score": "./score.mjs"
+  },
+  "scripts": {
+    "score:sample": "node score.mjs examples/sample-injury-claim-packet.json",
+    "test": "node test/score.test.mjs",
+    "privacy:scan": "node scripts/privacy-scan.mjs"
+  },
+  "keywords": [
+    "injury-claim",
+    "personal-injury",
+    "evidence-checklist",
+    "claim-factors",
+    "legaltech",
+    "law-firm",
+    "client-intake"
+  ],
+  "homepage": "https://www.injuryclaimking.com/",
+  "author": "Injury Claim King",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/premie/injury-claim-value-factors.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
